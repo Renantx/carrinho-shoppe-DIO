@@ -1,0 +1,14 @@
+{
+  "name": "06-shopee-cart",
+  "version": "1.0.0",
+  "description": "Lógica do carrinho de compras da Shopee (desafio DIO)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": ["shopee", "cart", "dio"],
+  "author": "",
+  "license": "ISC"
+}
